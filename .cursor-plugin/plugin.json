@@ -1,0 +1,23 @@
+{
+  "name": "flowvenue",
+  "version": "1.0.0",
+  "description": "Connect Cursor to Flowvenue and turn AI conversations into real business operations through governed workflows and MCP.",
+  "author": {
+    "name": "Flowvenue",
+    "email": "mricci@flowvenue.com"
+  },
+  "homepage": "https://www.flowvenue.com",
+  "repository": "https://github.com/flowvenue-it/cursor-plugin",
+  "license": "MIT",
+  "keywords": [
+    "flowvenue",
+    "mcp",
+    "workflow",
+    "business-processes",
+    "automation",
+    "crm",
+    "ai-agents"
+  ],
+  "logo": "assets/logo.png",
+  "mcpServers": "mcp.json"
+}
