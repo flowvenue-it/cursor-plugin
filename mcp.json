@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "flowvenue": {
+      "url": "https://api.flowvenue.com/api/inbound/mcp/v1"
+    }
+  }
+}
