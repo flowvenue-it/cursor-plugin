@@ -18,5 +18,6 @@
     "crm",
     "ai-agents"
   ],
+  "logo": "https://www.flowvenue.com/LogoFlowVenue.png",
   "mcpServers": "mcp.json"
 }
